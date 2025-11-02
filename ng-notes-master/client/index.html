@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="notesApp">
+<head>
+	<!-- Bootstrap & Fonts -->
+<link rel="stylesheet" href="assets/bootstrap/3.3.7/css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="assets/angular-loading-bar/build/loading-bar.min.css">
+
+<!-- Custom Styles -->
+<link rel="stylesheet" href="assets/css-masonry/masonry.css">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Optional pastel theme -->
+<style>
+  body {
+    background: linear-gradient(135deg, #f8e1f4, #d6eaff);
+    font-family: 'Poppins', sans-serif;
+  }
+  .navbar {
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+</style>
+
+  <meta charset="UTF-8">
+  <title>Diarium</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- AngularJS Libraries -->
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/1.0.29/angular-ui-router.min.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a class="logo" ui-sref="landing">Diarium</a>
+      <ul class="nav-links">
+        <li><a ui-sref="about">About</a></li>
+        <li><a ui-sref="entries">Entries</a></li>
+        <li><a ui-sref="calendar">Calendar</a></li>
+        <li><a ui-sref="login">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main content view -->
+  <div ui-view></div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+  <script src="controllers/landing.controller.js"></script>
+  <script src="controllers/about.controller.js"></script>
+  <script src="controllers/entries.controller.js"></script>
+  <script src="controllers/calendar.controller.js"></script>
+  <script src="controllers/login.controller.js"></script>
+
+</body>
+</html>

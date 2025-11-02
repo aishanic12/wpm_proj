@@ -1,0 +1,43 @@
+<div class="container entries-page">
+  <h2>My Entries</h2>
+  <p class="tagline">Reflect, write, and remember your moments.</p>
+
+  <div class="entry-actions">
+    <input type="text" placeholder="Search entries..." ng-model="searchText" />
+    <button class="button-main" ng-click="vm.newEntry()">+ New Entry</button>
+  </div>
+
+  <div class="entries-list">
+    <div class="entry-card" ng-repeat="entry in vm.entries | filter:searchText">
+      <h4>{{entry.title}}</h4>
+      <p>{{entry.content | limitTo:150}}...</p>
+      <p class="entry-date">{{entry.date | date}}</p>
+    </div>
+  </div>
+</div>
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#/landing" class="nav-item">
+      <i class="fa fa-home"></i>
+      <span>Home</span>
+    </a>
+    <a href="#/entries" class="nav-item">
+      <i class="fa fa-book"></i>
+      <span>Entries</span>
+    </a>
+    <a href="#/calendar" class="nav-item">
+      <i class="fa fa-calendar"></i>
+      <span>Calendar</span>
+    </a>
+    <a href="#/login" class="nav-item">
+      <i class="fa fa-user"></i>
+      <span>Login</span>
+    </a>
+    <a href="#/about" class="nav-item">
+      <i class="fa fa-info-circle"></i>
+      <span>About</span>
+    </a>
+  </div>
+</nav>
+
+

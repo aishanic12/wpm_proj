@@ -1,0 +1,25 @@
+<div class="container calendar-page" ng-controller="CalendarController">
+  <h2>Calendar</h2>
+  <p class="tagline">View and click on dates to see your diary entries 💜</p>
+
+  <div class="calendar-grid">
+    <div 
+      class="calendar-day" 
+      ng-repeat="day in days" 
+      ng-class="{hasEntry: vm.entriesByDate[day.dateString]}"
+      ng-click="vm.selectDate(day.dateString)">
+      {{ day.date }}
+    </div>
+  </div>
+
+  <div class="selected-entry" ng-if="vm.selectedDate">
+    <h3>Entries for {{ vm.selectedDate }}</h3>
+    <div ng-repeat="entry in vm.entriesByDate[vm.selectedDate]" class="entry-card">
+      <h4>{{ entry.title }}</h4>
+      <p>{{ entry.content }}</p>
+    </div>
+    <p ng-if="!vm.entriesByDate[vm.selectedDate].length">No entries for this date.</p>
+  </div>
+</div>
+
+

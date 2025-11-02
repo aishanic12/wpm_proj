@@ -1,0 +1,113 @@
+/* 🌸 Diarium Pastel Theme CSS */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fef9ff, #f6f9ff);
+  color: #333;
+  min-height: 100vh;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #6c63ff;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #6c63ff;
+}
+
+/* --- HERO SECTION --- */
+.landing-container {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f6f0ff, #e8faff);
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  color: #6c63ff;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+/* --- BUTTONS --- */
+button, .btn {
+  background-color: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: #5848d4;
+  transform: translateY(-2px);
+}
+
+/* --- PAGE CONTAINERS --- */
+.page-container {
+  padding: 60px 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-container h2 {
+  color: #6c63ff;
+  font-weight: 600;
+}
+
+.page-container p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* --- CALENDAR SECTION --- */
+#calendar {
+  margin-top: 40px;
+}
