@@ -24,6 +24,11 @@ app.config(function($stateProvider, $urlRouterProvider, $locationProvider) {
       templateUrl: 'views/calendar.view.html',
       controller: 'calendarController as vm'
     })
+    .state('todo', {
+      url: '/todo',
+      templateUrl: 'views/todo.view.html',
+      controller: 'todoController as vm'
+    })
     .state('login', {
       url: '/login',
       templateUrl: 'views/login.view.html',
@@ -33,3 +38,4 @@ app.config(function($stateProvider, $urlRouterProvider, $locationProvider) {
   // keep hash URLs clean
   $locationProvider.hashPrefix('');
 });
+

@@ -1,263 +1,84 @@
-/* 🌸 Diarium Pastel Theme Landing Page */
-
-body {
-  font-family: 'Roboto', sans-serif;
-  background-color: #f9f8ff;
-  color: #444;
-}
-
-/* Header */
-.pastel-header {
-  background: linear-gradient(135deg, #f6e1f9, #d0e8f2);
-  padding: 100px 20px;
-}
-.landing-logo {
-  width: 100px;
-  margin-bottom: 20px;
-}
-.landing-title {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 3em;
-  color: #5a3e8e;
-}
-.highlight {
-  color: #7b5eb8;
-}
-.landing-tagline {
-  font-size: 1.2em;
-  color: #555;
-  margin-bottom: 30px;
-}
-.pastel-btn {
-  background-color: #a1c4fd;
-  color: white;
-  padding: 10px 25px;
-  border-radius: 25px;
-  text-decoration: none;
-  transition: 0.3s;
-}
-.pastel-btn:hover {
-  background-color: #c2e9fb;
-  color: #333;
-}
-
-/* Intro */
-.landing-intro {
-  padding: 80px 0;
-  background-color: #fffafc;
-}
-.intro-img {
-  width: 80%;
-  border-radius: 20px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-}
-.intro-text h2 {
-  color: #5a3e8e;
-  margin-top: 20px;
-}
-.intro-text p {
-  color: #666;
-  font-size: 1.1em;
-}
-
-/* Features */
-.landing-features {
-  background-color: #f0f7ff;
-  padding: 80px 0;
-}
-.landing-features h2 {
-  color: #5a3e8e;
-  margin-bottom: 40px;
-}
-.feature-img {
-  width: 100px;
-  margin-bottom: 20px;
-}
-.feature h3 {
-  color: #7b5eb8;
-}
-.feature p {
-  color: #555;
-}
-
-/* Moodboard */
-.landing-mood {
-  padding: 80px 0;
-  background-color: #fffafc;
-}
-.theme-img {
-  width: 70%;
-  border-radius: 15px;
-  margin-top: 30px;
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
-}
-
-/* Footer */
-.landing-footer {
-  background-color: #e9f5ff;
-  padding: 25px 0;
-  color: #777;
-  font-size: 0.9em;
-}
-.nav-icons a[title]:hover::after {
-  content: attr(title);
-  position: absolute;
-  background: #fff;
-  color: #6a5acd;
-  font-size: 0.8rem;
-  padding: 4px 8px;
-  border-radius: 6px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  top: 50px;
-}
-/* Common page styling */
-.container {
-  max-width: 800px;
-  margin: 50px auto;
-  padding: 20px;
-  background: #f9f8ff;
-  border-radius: 20px;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-}
-
-h2 {
-  color: #6a5acd;
-  font-weight: 700;
-  text-align: center;
-}
-
-.tagline {
-  text-align: center;
-  color: #9370db;
-  margin-bottom: 30px;
-}
-
-/* Login form */
-.login-form {
+/* LANDING PAGE - Pastel Theme */
+.landing-container {
+  min-height: calc(100vh - 100px);
   display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
-
-.login-form input {
-  padding: 10px;
-  border-radius: 8px;
-  border: 1px solid #d6c8ff;
-}
-
-.button-main {
-  background-color: #6a5acd;
-  color: #fff;
-  padding: 10px;
-  border-radius: 8px;
-  border: none;
-  cursor: pointer;
-}
-
-.button-main:hover {
-  background-color: #7b68ee;
-}
-
-.button-secondary {
-  text-align: center;
-  color: #6a5acd;
-  display: block;
-  margin-top: 10px;
-}
-
-/* Entries */
-.entry-card {
-  background: #fff;
-  border-radius: 15px;
-  padding: 15px;
-  margin-bottom: 15px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-}
-
-.entry-date {
-  color: #9370db;
-  font-size: 0.9rem;
-  text-align: right;
-}
-
-/* Calendar */
-#calendar {
-  background: #fff;
-  border-radius: 15px;
-  padding: 20px;
-  text-align: center;
-}
-
-
-/* Navigation bar */
-.navbar {
-  background-color: #f2ecff;
-  border-bottom: 2px solid #e0d6ff;
-  padding: 10px 0;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-
-.nav-container {
-  display: flex;
+  align-items: center;
   justify-content: center;
-  gap: 25px;
-}
-
-.nav-item {
+  padding: 60px 20px;
   text-align: center;
-  color: #6a5acd;
-  text-decoration: none;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 14px;
-  transition: all 0.3s ease;
+  animation: fadeInUp 0.8s ease-out;
 }
 
-.nav-item i {
-  display: block;
-  font-size: 20px;
-  margin-bottom: 3px;
+.landing-container .content {
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-.nav-item:hover {
-  color: #7b68ee;
-  transform: translateY(-2px);
+/* Large centered heading */
+.landing-container .diarium-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #9b7bc7, #e084b8, #8bb3e8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 24px;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  animation: fadeInUp 1s ease-out 0.2s both;
 }
 
-
-/* Calendar grid */
-.calendar-grid {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 10px;
-  margin-top: 20px;
-  text-align: center;
+/* Subheading text */
+.landing-container .tagline {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #6b7280;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  animation: fadeInUp 1s ease-out 0.4s both;
 }
 
-.calendar-day {
-  background: #f8f6ff;
-  border: 1px solid #e2d9ff;
-  border-radius: 10px;
-  padding: 15px 0;
-  cursor: pointer;
-  transition: all 0.3s ease;
+/* Decorative elements */
+.landing-container::before {
+  content: '✨';
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  font-size: 3rem;
+  opacity: 0.3;
+  animation: float 3s ease-in-out infinite;
 }
 
-.calendar-day:hover {
-  background: #e6dcff;
+.landing-container::after {
+  content: '💜';
+  position: absolute;
+  bottom: 20%;
+  right: 10%;
+  font-size: 3rem;
+  opacity: 0.3;
+  animation: float 3s ease-in-out infinite 1.5s;
 }
 
-.calendar-day.hasEntry {
-  background-color: #c9b8ff;
-  color: #fff;
-  font-weight: bold;
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
 }
 
-.selected-entry {
-  margin-top: 30px;
-  background: #fff;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+/* Responsive */
+@media (max-width: 768px) {
+  .landing-container .diarium-title {
+    font-size: 3.5rem;
+  }
+  
+  .landing-container .tagline {
+    font-size: 1.2rem;
+  }
 }

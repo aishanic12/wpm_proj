@@ -1,41 +1,38 @@
-angular.module('diariumApp')
-.controller('AboutController', function($scope) {
+app.controller('aboutController', function($scope) {
+  var vm = this;
+  console.log("AboutController loaded");
   
   // Basic page information
-  $scope.appName = 'Diarium';
-  $scope.tagline = 'Your Personal Digital Diary 💜';
+  vm.appName = 'Diarium';
+  vm.tagline = 'Your Personal Digital Diary 💜';
   
   // About sections
-  $scope.features = [
+  vm.features = [
     {
-      icon: 'fa-pen-fancy',
+      icon: 'fa-pencil',
       title: 'Express Freely',
-      description: 'Write your thoughts, feelings, and reflections without limits. Diarium gives you a safe, calm space to express yourself.'
+      description: 'Write Your Thoughts, Feelings, And Reflections Without Limits. Diarium Gives You A Safe, Calm Space To Express Yourself.'
     },
     {
-      icon: 'fa-calendar-check',
-      title: 'Organize by Date',
-      description: 'Automatically organizes entries by date so you can look back and relive your best moments easily.'
+      icon: 'fa-calendar',
+      title: 'Organize By Date',
+      description: 'Automatically Organizes Entries By Date So You Can Look Back And Relive Your Best Moments Easily.'
     },
     {
       icon: 'fa-lock',
       title: 'Private & Secure',
-      description: 'Your notes stay yours. All entries are stored securely with options to back them up or keep them offline.'
+      description: 'Your Notes Stay Yours. All Entries Are Stored Securely With Options To Back Them Up Or Keep Them Offline.'
     },
     {
-      icon: 'fa-palette',
+      icon: 'fa-paint-brush',
       title: 'Pastel-Themed Design',
-      description: 'Enjoy a soothing interface with gentle pastel tones to make journaling relaxing and beautiful.'
+      description: 'Enjoy A Soothing Interface With Gentle Pastel Tones To Make Journaling Relaxing And Beautiful.'
     }
   ];
 
   // Credits
-  $scope.developer = {
-    name: 'Aishani Chaganti',
-    message: 'Built with ❤️ using the MEAN stack (MongoDB, Express, AngularJS, Node.js).'
+  vm.developer = {
+    name: 'Team 1',
+    message: 'Built With ❤️ Using The MEAN Stack (MongoDB, Express, AngularJS, Node.js).'
   };
-});
-
-app.controller('aboutController', function($scope) {
-  console.log("AboutController loaded");
 });

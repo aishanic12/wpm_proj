@@ -1,113 +1,140 @@
-/* 🌸 Diarium Pastel Theme CSS */
-
-body {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  background: linear-gradient(135deg, #fef9ff, #f6f9ff);
-  color: #333;
-  min-height: 100vh;
-}
-
-/* --- NAVBAR --- */
+/* NAVBAR STYLING - Pastel Theme */
 .navbar {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 14px 30px;
+  background: linear-gradient(135deg, rgba(255, 245, 250, 0.98), rgba(248, 235, 255, 0.98));
+  padding: 20px 50px;
+  box-shadow: 0 4px 20px rgba(218, 165, 218, 0.15);
   position: sticky;
   top: 0;
   z-index: 1000;
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(218, 165, 218, 0.2);
 }
 
-.navbar .logo {
-  font-size: 1.8rem;
-  font-weight: 600;
-  color: #6c63ff;
-  letter-spacing: 1px;
-  text-decoration: none;
-}
-
-.navbar ul {
+.nav-container {
   display: flex;
-  gap: 25px;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logo:hover {
+  transform: translateX(-3px);
+}
+
+.logo h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 32px;
+  background: linear-gradient(135deg, #9b7bc7, #e084b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  letter-spacing: -0.02em;
+  transition: all 0.3s ease;
+}
+
+.logo:hover h1 {
+  background: linear-gradient(135deg, #e084b8, #8bb3e8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nav-links {
   list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 40px;
   margin: 0;
   padding: 0;
 }
 
-.navbar ul li a {
+.nav-links li {
+  position: relative;
+}
+
+.nav-links li a {
   text-decoration: none;
-  color: #666;
+  color: #6b7280;
+  font-family: 'Poppins', sans-serif;
   font-weight: 500;
-  transition: color 0.3s;
+  font-size: 16px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  display: inline-block;
 }
 
-.navbar ul li a:hover {
-  color: #6c63ff;
+.nav-links li a::before {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #9b7bc7, #e084b8);
+  border-radius: 2px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateX(-50%);
 }
 
-/* --- HERO SECTION --- */
-.landing-container {
-  text-align: center;
-  padding: 80px 20px;
-  background: linear-gradient(135deg, #f6f0ff, #e8faff);
-  min-height: calc(100vh - 80px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-.hero-text h1 {
-  font-size: 3rem;
-  color: #6c63ff;
-  margin-bottom: 10px;
-}
-
-.hero-text p {
-  font-size: 1.2rem;
-  color: #777;
-  margin-bottom: 40px;
-}
-
-/* --- BUTTONS --- */
-button, .btn {
-  background-color: #6c63ff;
-  color: #fff;
-  border: none;
-  padding: 14px 30px;
-  border-radius: 30px;
-  font-size: 1rem;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-button:hover, .btn:hover {
-  background-color: #5848d4;
+.nav-links li a:hover {
+  color: #9b7bc7;
+  background: linear-gradient(135deg, rgba(255, 214, 232, 0.3), rgba(230, 213, 255, 0.3));
   transform: translateY(-2px);
 }
 
-/* --- PAGE CONTAINERS --- */
-.page-container {
-  padding: 60px 40px;
-  max-width: 900px;
-  margin: 0 auto;
+.nav-links li a:hover::before {
+  width: 70%;
 }
 
-.page-container h2 {
-  color: #6c63ff;
-  font-weight: 600;
+.entries-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+  background: linear-gradient(to right, #f6d365, #fda085);
+  min-height: 100vh;
 }
 
-.page-container p {
+.entries-container h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.entry-card {
+  background: white;
+  width: 60%;
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.entry-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.entry-card h3 {
+  margin: 0;
+  color: #444;
+}
+
+.entry-card p {
   color: #555;
-  line-height: 1.6;
-}
-
-/* --- CALENDAR SECTION --- */
-#calendar {
-  margin-top: 40px;
+  font-size: 1rem;
 }
